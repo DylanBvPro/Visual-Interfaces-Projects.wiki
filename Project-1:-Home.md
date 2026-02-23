@@ -25,11 +25,50 @@ These particular metrics were chosen out of a curiosity about how global populat
 A full, detailed walkthrough—covering all features, attributes, and design decisions—will be available here:  
 **(Link to GitHub Wiki page once created)**
 
-### Quick Start
-1. Launch the project locally, or connect to the hosted version.  
-2. Navigate to **Project 1** via the top banner or the Projects section.  
-3. You will arrive at the **Single Statistic Charts** page.  
 
+### Quick Start
+
+1. Launch the project locally, or connect to the hosted version.  
+2. Navigate to **Project 1** using the top banner or the Projects section.  
+3. You will arrive at the **Single Statistic Charts** page.
+
+<img width="1881" height="910" alt="image" src="https://github.com/user-attachments/assets/dd49297f-1412-40ec-83d2-1ef03a267fa4" />
+
+On the right side of the page, you’ll find a dropdown menu that allows you to select which dataset you want to view. When you choose a dataset, all charts on the page will automatically update to reflect your selection.
+
+You can also **click and drag** across the scatterplot to highlight specific data points. Any point partially within the drag area will be isolated, and the comparative analysis charts will update to show only the selected countries.
+
+To add or remove countries manually, use the **checkbox list** in the search bar on the right side of the scatterplot.
+
+Hovering over any data point will display additional details about that specific value.
+
+For dense datasets, you can use the **up and down arrow keys** to move between nearby points, making it easier to explore crowded regions of the chart.
+
+![Recording 2026-02-23 032635](https://github.com/user-attachments/assets/a0e8c22c-df4b-4fd9-83f4-e130e0b49859)
+
+Scrolling down, you’ll find the **bar chart**, which is linked to the selected dataset and includes a **play bar** that animates the data across all available years.
+
+![Recording 2026-02-23 033054](https://github.com/user-attachments/assets/0a693a8e-fd9e-4f65-8dac-c9b853e1dce1)
+
+Below the bar chart is the **interactive world map**, which can be hovered over for additional details and also includes a play bar to animate the dataset across relevant years.
+
+![Recording 2026-02-23 033753](https://github.com/user-attachments/assets/4db85f28-dc9f-411a-9521-321a56ce8148)
+
+Next, navigate to the top banner and click on **Comparative Analysis Charts**.
+
+This page will look similar to the **Single Statistic Charts** page, but here you can interact with multiple variables at once. The following controls are available:
+
+- **X** — sets the variable for the horizontal axis  
+- **Y** — sets the variable for the vertical axis  
+- **R** — controls the size of each circle (radius)  
+- **Year** — available only when neither X nor Y is set to *Year*  
+- **Data Visualization Type** — defaults to *Scatterplot*; all other options are experimental and may behave unpredictably
+
+This page allows you to explore relationships between variables and visualize how different metrics interact across countries and years.
+
+![Recording 2026-02-23 035511](https://github.com/user-attachments/assets/806fdd05-42b9-4d74-b7b5-e35e9919b19d)
+
+For a more extensive demo with additional details and images, please refer to the **Project 1: Walkthrough** page.
 
 ---
 
