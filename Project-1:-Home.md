@@ -23,7 +23,7 @@ These particular metrics were chosen out of a curiosity about how global populat
 ## 3. Walkthrough
 
 A full, detailed walkthrough—covering all features, attributes, and design decisions—will be available here:  
-**(Link to GitHub Wiki page once created)**
+**([Project 1: Walkthrough](https://github.com/DylanBvPro/Visual-Interfaces-Projects/wiki/Project-1:-Walkthrough))**
 
 
 ### Quick Start
@@ -105,6 +105,8 @@ For a more extensive demo with additional details and images, please refer to th
 **Writing & Editing Support**  
 - Copilot assisted with spelling, punctuation, and clarity improvements throughout this wiki page.
 
+---
 
+## 6. Final Thoughts/Conclusion
 
 ---
