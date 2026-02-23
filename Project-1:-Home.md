@@ -39,6 +39,33 @@ A full, detailed walkthrough—covering all features, attributes, and design dec
 ---
 
 ## 5. Acknowledgements
-*To be added.*
+
+**Data Sources**  
+- Global demographic data provided by **Our World in Data**  
+  [https://ourworldindata.org/](https://ourworldindata.org/)
+
+**UI Boilerplate**  
+- Initial multi‑page HTML structure adapted from this CodeSandbox template, then modified with the assistance of A.I.  
+  [CodeSandbox Template](https://codesandbox.io/p/sandbox/multi-page-html-0ejcp?file=%2Fpages%2Fabout.html%3A14%2C3-15%2C1)
+
+**Country ISO Code Mapping**  
+- Base ISO2 conversion logic derived in part from this implementation:  
+  [vtex/country-iso-3-to-2](https://github.com/vtex/country-iso-3-to-2/blob/master/index.js)
+
+**CSS & UI Enhancements**  
+- Popup and interface element techniques referenced from GeeksforGeeks tutorials  
+  [How to Create a Popup Box](https://www.geeksforgeeks.org/html/how-to-create-popup-box-using-html-and-css/)
+
+**Data Visualization Inspiration**  
+- Statistical distribution references and visualization ideas from DataScienceDojo  
+  [Types of Statistical Distributions in ML](https://datasciencedojo.com/blog/types-of-statistical-distributions-in-ml/)
+
+**Development Assistance**  
+- GitHub Copilot provided support during development and debugging.
+
+**Writing & Editing Support**  
+- Copilot assisted with spelling, punctuation, and clarity improvements throughout this wiki page.
+
+
 
 ---
