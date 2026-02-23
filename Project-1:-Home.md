@@ -58,11 +58,11 @@ Next, navigate to the top banner and click on **Comparative Analysis Charts**.
 
 This page will look similar to the **Single Statistic Charts** page, but here you can interact with multiple variables at once. The following controls are available:
 
+- **R** — controls the size of each circle (radius) 
 - **X** — sets the variable for the horizontal axis  
-- **Y** — sets the variable for the vertical axis  
-- **R** — controls the size of each circle (radius)  
-- **Year** — available only when neither X nor Y is set to *Year*  
+- **Y** — sets the variable for the vertical axis   
 - **Data Visualization Type** — defaults to *Scatterplot*; all other options are experimental and may behave unpredictably
+- **Year** — available only when neither X nor Y is set to *Year*  
 
 This page allows you to explore relationships between variables and visualize how different metrics interact across countries and years.
 
