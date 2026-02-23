@@ -8,7 +8,7 @@ Each project includes a walkthrough, design notes, implementation details, and r
 ## Projects Overview
 
 ### **[Project 1: Our World In Data](https://github.com/DylanBvPro/Visual-Interfaces-Projects/wiki/Project-1:-Home)**
-An interactive D3-based visualization exploring global population, life expectancy, and income distributions.  
+An interactive D3-based visualization that explores global datasets sourced from Our World in Data.
 Includes data processing steps, UI design notes, and a full walkthrough.
 
 ---
