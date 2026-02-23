@@ -99,6 +99,10 @@ For a more extensive demo with additional details and images, please refer to th
 - Statistical distribution references and visualization ideas from DataScienceDojo  
   [Types of Statistical Distributions in ML](https://datasciencedojo.com/blog/types-of-statistical-distributions-in-ml/)
 
+**Design Inspiration**
+- Gapminder heavily influenced the early design direction and goals of this project, especially its interactive and comparative visual style.  
+  [Explore their platform](https://www.gapminder.org/tools)
+
 **Development Assistance**  
 - GitHub Copilot provided support during development and debugging.
 
@@ -107,6 +111,12 @@ For a more extensive demo with additional details and images, please refer to th
 
 ---
 
-## 6. Final Thoughts/Conclusion
+## 6. Final Thoughts / Conclusion
 
----
+### A. Reflections  
+This project became a genuinely engaging exploration of D3, data distribution, and data manipulation. Working through the challenges pushed me to better understand how visual encodings, interactivity, and dataset structure all influence the final result.  
+
+I’ll be honest: without the ability to use AI tools, I would have had to significantly scale back the scope. AI accelerated the tedious parts—debugging, spacing adjustments, date calculations, and general troubleshooting—allowing me to focus more on design decisions and experimentation. It feels only right to acknowledge GitHub Copilot and other AI assistants for the support they provided throughout development.
+
+### B. Looking Ahead  
+If I had more time (and fewer competing priorities), my next step would be a full cleanup pass on the codebase. Right now, I estimate there’s roughly **10–15% redundant code** and **5–10% dead or legacy code** lingering from earlier iterations. With additional time, I would consolidate repeated logic, remove bloat, and bring everything in line with cleaner development practices.  
