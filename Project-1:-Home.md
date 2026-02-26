@@ -94,7 +94,7 @@ Hovering over any data point will display additional details about that specific
 
 For dense datasets, you can use the **up and down arrow keys** to move between nearby points, making it easier to explore crowded regions of the chart.
 
-![Recording 2026-02-23 032635](https://github.com/user-attachments/assets/a0e8c22c-df4b-4fd9-83f4-e130e0b49859)
+![Recording 2026-02-23 032635](https://github.com/user-attachments/assets/209377e6-4150-4856-9275-03c21628e19b)
 
 Scrolling down, you’ll find the **bar chart**, which is linked to the selected dataset and includes a **play bar** that animates the data across all available years.
 
@@ -104,11 +104,11 @@ Below the bar chart, there is a set of interactive maps that let you explore the
 
 Further down, an additional interactive map allows you to directly manage your dataset: click a country to add it, or click a highlighted country to remove it from your selection.
 
-![Recording 2026-02-26 150502](https://github.com/user-attachments/assets/53bdbd92-d8b5-4335-a462-6122a460377e)
+![Recording 2026-02-26 170129](https://github.com/user-attachments/assets/f07a255d-cfd2-4546-9b99-bcb2df544b56)
 
 Below the chart cluster is the **interactive world map**, which can be hovered over for additional details and also includes a play bar to animate the dataset across relevant years.
 
-![Recording 2026-02-23 033753](https://github.com/user-attachments/assets/4db85f28-dc9f-411a-9521-321a56ce8148)
+![Recording 2026-02-23 033753](https://github.com/user-attachments/assets/193c9c9b-3a1c-4192-aa00-e44dba9c08fe)
 
 Next, navigate to the top banner and click on **Comparative Analysis Charts**.
 
@@ -122,19 +122,19 @@ This page will look similar to the **Single Statistic Charts** page, but here yo
 
 This page allows you to explore relationships between variables and visualize how different metrics interact across countries and years.
 
-![Recording 2026-02-23 035511](https://github.com/user-attachments/assets/806fdd05-42b9-4d74-b7b5-e35e9919b19d)
+![Recording 2026-02-23 035511](https://github.com/user-attachments/assets/100d0777-aa2a-46c7-acbb-2d06fa827364)
 
 Outside of the scatterplot, the other visualization options are more experimental. They function correctly, but they can be difficult to interpret if you’re not already familiar with how those visualization types work.
 
-![Recording 2026-02-26 151257](https://github.com/user-attachments/assets/3c2ab701-bf63-47d1-9dee-21403b356430)
+![Recording 2026-02-26 151257](https://github.com/user-attachments/assets/a03d19ca-df0c-4fec-b96b-3f91e92b1ae9)
 
 The chart can become confusing for a user when Select All is enabled while Year is still assigned to either the X or Y axis. In that situation, every country is plotted for every available year, creating dense overlap and making the visualization difficult to read. Select All works best when neither axis uses Year, since each country then appears only once and the chart remains clear.
 
-![Recording 2026-02-26 151833](https://github.com/user-attachments/assets/ede55734-7279-4bea-a2e5-44c877690dee)
+![Recording 2026-02-26 151833](https://github.com/user-attachments/assets/4edb2981-abc6-49a4-8432-a93754d91846)
 
 Below the graph, you’ll find a bar chart. This chart provides another point of comparison against the more advanced visualization above. Functionally, it behaves the same as the single‑statistic bar chart, offering a simpler way to compare values across countries.
 
-For a more extensive demo with additional details and images, please refer to the **Project 1: Walkthrough** page.
+For a more extensive demo with additional details and images, please refer to the **[Project 1: Walkthrough](https://github.com/DylanBvPro/Visual-Interfaces-Projects/wiki/Project-1:-Walkthrough)** page.
 
 ---
 
