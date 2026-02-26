@@ -2,6 +2,7 @@
 
 This walkthrough provides a complete tour of **Project 1: Our World in Data Visualization**, covering every major feature, interaction pattern, and design choice. It is intended as a comprehensive guide for new users and a reference for anyone exploring the project’s interactive charts and comparative tools.
 
+##[Demo Video](https://youtu.be/H_xfoaUoxOg)##
 ---
 
 ## 1. Getting Started
