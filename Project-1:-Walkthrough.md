@@ -11,8 +11,6 @@ This walkthrough provides a complete tour of **Project 1: Our World in Data Visu
 2. Navigate to **Project 1** using the top navigation bar or the Projects section.  
 3. You will arrive at the **Single Statistic Charts** page, the primary hub for exploring individual datasets.
 
-<img width="1830" height="941" alt="image" src="https://github.com/user-attachments/assets/8182ae61-42c5-4cc2-9823-4e6183659d25" />
-
 ![Recording 2026-02-26 1624001](https://github.com/user-attachments/assets/46aa92f3-ecd1-4806-9ca3-8d79cd9305d7)
 
 ---
