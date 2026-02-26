@@ -93,7 +93,9 @@ These three charts update together and provide different perspectives on the sam
 
 ### Interactions
 - **Click a country to add it to your selection**  
+
 - **Click a highlighted country to remove it**  
+
 - **Hover for details**  
 
 ![Recording 2026-02-26 170129](https://github.com/user-attachments/assets/f07a255d-cfd2-4546-9b99-bcb2df544b56)
@@ -128,11 +130,14 @@ This page expands the project’s capabilities by allowing users to compare **mu
 
 ### Interactions
 - **Hover for details**
+
 - **Buttons**  
   * **Select All** selects every country except the *World* aggregate category.  
   * **Clear All** removes all currently selected countries. 
+
 - **Click and drag selection**  
   Drag across the scatterplot to highlight specific data points. Any point partially inside the selection box becomes active. All linked charts update to show only the selected countries.
+
 - **Keyboard navigation**  
   Use the **up** and **down arrow keys** to move between nearby points—helpful when the chart becomes visually dense.
 
@@ -164,4 +169,5 @@ Below the comparative scatterplot is a bar chart that mirrors the functionality 
 
 ### Interactions
 - **Hover for details**  
+
 - **Use the play bar** to animate the bar chart across years
